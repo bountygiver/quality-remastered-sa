@@ -1,0 +1,22 @@
+{
+    "recipe": 
+    [
+        ["qr-plastic-bacteria-upgrade", "qr-upquality-qr-plastic-bacteria"],
+        ["qr-jelly", "qr-upquality-jellynut-processing"],
+        ["qr-yumako-mash", "qr-upquality-yumako-processing"],
+        ["qr-raw-fish", "qr-upquality-fish-breeding"],
+        ["qr-wood", "qr-upquality-wood-processing"],
+        ["qr-calcite", "qr-upquality-calcite"],
+        ["qr-iron-plate-advanced", "qr-upquality-casting-iron"],
+        ["qr-biter-egg", "qr-upquality-biter-egg"],
+        ["qr-ice", "qr-upquality-ice"],
+        ["qr-tungsten-carbide", "qr-upquality-tungsten-carbide"],
+        ["qr-uranium-ore", "qr-upquality-uranium-ore"],
+        ["qr-recycler", "qr-upquality-recycler"],
+        ["qr-supercapacitor", "qr-upquality-supercapacitor"],
+        ["qr-tungsten-ore", "qr-upquality-tungsten-ore"],
+        ["qr-holmium-ore", "qr-upquality-holmium-ore"],
+        ["qr-lithium", "qr-upquality-lithium"],
+        ["qr-promethium-asteroid-chunk", "qr-upquality-promethium-asteroid-chunk"]
+    ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "quality-remastered-sa",
+  "version": "0.2.0",
+  "title": "Quality Remastered - Space Age",
+  "author": "bountygiver (Niflthaena for orginial recipes)",
+  "factorio_version": "2.0",
+  "dependencies": ["quality-remastered >= 0.2.0", "space-age >= 2.0.0"],
+  "quality_required": true,
+  "description": "Make quality remastered reworked version use space age recipes."
+}
